@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — MEY New York</title>
+  <meta name="description" content="Learn about MEY New York — a Japanese-owned boutique hair salon in the East Village, Manhattan." />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .about-content { display: grid; grid-template-columns: 1fr 1fr; gap: 8rem; align-items: center; }
+    .about-img-stack { position: relative; }
+    .about-img-main { width: 100%; aspect-ratio: 3/4; object-fit: cover; display: block; }
+    .about-img-accent {
+      position: absolute; bottom: -3rem; right: -3rem;
+      width: 55%; aspect-ratio: 1; object-fit: cover;
+      border: 6px solid var(--white);
+    }
+    .about-body p { color: var(--muted); line-height: 2; margin-bottom: 1.5rem; font-size: 0.95rem; }
+    .about-values { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 3rem; }
+    .value-item { padding: 1.75rem; border: 1px solid var(--border); }
+    .value-icon { font-size: 1.5rem; color: var(--gold); margin-bottom: 0.75rem; }
+    .value-title { font-family: var(--font-display); font-size: 1.2rem; margin-bottom: 0.5rem; }
+    .value-text { font-size: 0.82rem; color: var(--muted); line-height: 1.8; }
+    .team-full { background: var(--black); padding: 8rem 4rem; }
+    .team-full .section-title { color: var(--white); }
+    .team-cards {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 3rem; margin-top: 4rem;
+    }
+    .team-card-full { }
+    .team-card-photo { aspect-ratio: 3/4; overflow: hidden; margin-bottom: 1.5rem; }
+    .team-card-photo img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(10%); transition: transform 0.6s ease, filter 0.6s ease; }
+    .team-card-full:hover .team-card-photo img { transform: scale(1.04); filter: grayscale(0%); }
+    .team-card-name { font-family: var(--font-display); font-size: 2rem; color: var(--white); font-weight: 300; margin-bottom: 0.25rem; }
+    .team-card-role { font-size: 0.6rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.75rem; }
+    .team-card-note { font-size: 0.82rem; color: rgba(250,250,247,0.4); line-height: 1.7; }
+    .basement-section { background: var(--cream); padding: 8rem 4rem; }
+    .basement-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center; }
+    .basement-body p { color: var(--muted); line-height: 2; margin-bottom: 1.5rem; font-size: 0.95rem; }
+    @media (max-width: 900px) {
+      .about-content { grid-template-columns: 1fr; gap: 4rem; }
+      .about-img-accent { display: none; }
+      .team-full { padding: 5rem 2rem; }
+      .basement-section { padding: 5rem 2rem; }
+      .basement-inner { grid-template-columns: 1fr; gap: 3rem; }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="nav scrolled" id="nav">
+  <a href="index.html" class="nav-logo-text">MEY</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="index.html#stylists">Stylists</a></li>
+    <li><a href="index.html#pricing">Pricing</a></li>
+    <li><a href="policy.html">Policy</a></li>
+    <li><a href="recruit.html">Recruit</a></li>
+    <li><a href="events.html">Events</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+    <li><a href="https://squareup.com/appointments/book/meynewyork" target="_blank" class="nav-book">Book Now</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-grid"></div>
+  <div class="page-hero-content">
+    <p class="page-hero-eyebrow">Our Story</p>
+    <h1 class="page-hero-title">About <em>MEY</em></h1>
+  </div>
+</div>
+
+<section style="padding:8rem 4rem; background:var(--white);">
+  <div class="about-content">
+    <div class="about-img-stack reveal">
+      <img class="about-img-main" src="https://meynewyork.com/wp-content/uploads/2024/07/image00001-7-scaled.jpg" alt="MEY New York Salon" />
+      <img class="about-img-accent" src="https://meynewyork.com/wp-content/uploads/2024/07/image00004-262x393.jpg" alt="Stylist at work" />
+    </div>
+    <div class="about-body reveal reveal-delay-2">
+      <p class="section-label">Our Story</p>
+      <h2 class="section-title">Where Japanese craft<br>meets <em>New York soul</em></h2>
+      <div class="section-divider"></div>
+      <p>MEY New York opened its doors in the East Village with a clear vision: to bring the precision and care of Japanese hair artistry to the vibrant, eclectic streets of New York City. Our name — MEY — is a reflection of warmth, personality, and a commitment to making every client feel truly seen.</p>
+      <p>Over six years, we have grown into a beloved community salon. Fully booked every single day, our team has earned the trust of clients from across NYC and beyond. We are more than a salon — we are a creative space, a community hub, and a place where every haircut tells a story.</p>
+      <p>We are proud to be one of only a select few salons in New York City chosen by Hoyu — one of Japan's leading cosmetic companies — to carry the exclusive BYKARTE treatment.</p>
+      <div class="about-values">
+        <div class="value-item reveal">
+          <div class="value-icon">✦</div>
+          <div class="value-title">Precision</div>
+          <p class="value-text">Rooted in Japanese technique, every cut and color is executed with exactness and care.</p>
+        </div>
+        <div class="value-item reveal reveal-delay-1">
+          <div class="value-icon">✦</div>
+          <div class="value-title">Community</div>
+          <p class="value-text">We are building something bigger than a salon — a community of style and creative spirit.</p>
+        </div>
+        <div class="value-item reveal reveal-delay-2">
+          <div class="value-icon">✦</div>
+          <div class="value-title">Warmth</div>
+          <p class="value-text">Every client is welcomed with genuine care. You are not just a booking — you are family.</p>
+        </div>
+        <div class="value-item reveal reveal-delay-3">
+          <div class="value-icon">✦</div>
+          <div class="value-title">Innovation</div>
+          <p class="value-text">From BYKARTE to bold color work, we stay at the edge of what's possible in hair.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="team-full">
+  <div class="text-center reveal">
+    <p class="section-label" style="color:var(--gold);">The People Behind MEY</p>
+    <h2 class="section-title" style="color:var(--white);">Our <em>Team</em></h2>
+    <div class="section-divider" style="margin:0 auto 1rem;"></div>
+    <p class="section-intro" style="color:rgba(250,250,247,0.5);">Five talented stylists, one unified vision of creative excellence.</p>
+  </div>
+  <div class="team-cards">
+    <div class="team-card-full reveal">
+      <div class="team-card-photo">
+        <img src="https://meynewyork.com/wp-content/uploads/2024/07/image00004-262x393.jpg" alt="Suguru" />
+      </div>
+      <h3 class="team-card-name">Suguru</h3>
+      <p class="team-card-role">Owner Stylist</p>
+      <p class="team-card-note">The visionary behind MEY New York. Suguru founded the salon with a dream of creating a Japanese-quality experience in the heart of the East Village.</p>
+    </div>
+    <div class="team-card-full reveal reveal-delay-1">
+      <div class="team-card-photo">
+        <img src="https://meynewyork.com/wp-content/uploads/2024/07/image00001-10-262x374.jpg" alt="Nozomi" />
+      </div>
+      <h3 class="team-card-name">Nozomi</h3>
+      <p class="team-card-role">Master Stylist</p>
+      <p class="team-card-note">A master of her craft. Nozomi works Tuesdays, Thursdays, and Saturdays. Please email or DM through Instagram to check her availability.</p>
+    </div>
+    <div class="team-card-full reveal reveal-delay-2">
+      <div class="team-card-photo">
+        <img src="https://meynewyork.com/wp-content/uploads/2024/07/image00002-262x393.jpg" alt="Kiyo" />
+      </div>
+      <h3 class="team-card-name">Kiyo</h3>
+      <p class="team-card-role">Master Stylist</p>
+      <p class="team-card-note">Known for razor-cut precision and bold color work, Kiyo's transformations are as technically impressive as they are beautiful.</p>
+    </div>
+    <div class="team-card-full reveal reveal-delay-3">
+      <div class="team-card-photo">
+        <img src="https://meynewyork.com/wp-content/uploads/2024/07/image00003-262x393.jpg" alt="Masa" />
+      </div>
+      <h3 class="team-card-name">Masa</h3>
+      <p class="team-card-role">Director Stylist</p>
+      <p class="team-card-note">With an eye for modern, effortless style, Masa brings a directorial creative vision that elevates every client experience.</p>
+    </div>
+    <div class="team-card-full reveal reveal-delay-4">
+      <div class="team-card-photo">
+        <img src="https://meynewyork.com/wp-content/uploads/2024/07/S__10117250-262x388.jpg" alt="Gon" />
+      </div>
+      <h3 class="team-card-name">Gon</h3>
+      <p class="team-card-role">Vice President</p>
+      <p class="team-card-note">The strategic backbone of MEY. Gon joins the salon on Tuesdays, Saturdays, and Sundays (and sometimes Mondays and Fridays too).</p>
+    </div>
+  </div>
+</div>
+
+<div class="basement-section">
+  <div class="basement-inner">
+    <div class="reveal">
+      <p class="section-label">Also at MEY</p>
+      <h2 class="section-title">MEY <em>Basement</em></h2>
+      <div class="section-divider"></div>
+      <div class="basement-body">
+        <p>Hidden below the salon, MEY Basement is a speakeasy-style vintage boutique carrying a carefully curated selection of designer and luxury vintage clothing — Yohji Yamamoto, Comme des Garçons, Issey Miyake, Armani, Versace, and more.</p>
+        <p>Open Thursday through Tuesday, 11am–7pm. Closed Wednesday.</p>
+      </div>
+      <a href="https://www.instagram.com/meynewyork_base/" target="_blank" class="btn-primary">View @meynewyork_base ↗</a>
+    </div>
+    <div class="reveal reveal-delay-2">
+      <img src="https://meynewyork.com/wp-content/uploads/2024/07/image00001-7-scaled.jpg" alt="MEY Basement" style="width:100%;aspect-ratio:4/3;object-fit:cover;filter:sepia(20%);" />
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand-name">MEY New York</div>
+      <p class="footer-tagline">"Warm in spirit,<br>cool in style"</p>
+    </div>
+    <div>
+      <p class="footer-col-title">Navigate</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="index.html#stylists">Our Stylists</a></li>
+        <li><a href="index.html#pricing">Pricing</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-col-title">Info</p>
+      <ul class="footer-links">
+        <li><a href="policy.html">Salon Policy</a></li>
+        <li><a href="bykarte.html">BYKARTE Treatment</a></li>
+        <li><a href="recruit.html">Join Our Team</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-col-title">Visit Us</p>
+      <ul class="footer-links">
+        <li><a href="#">90 E 3rd St, NY 10003</a></li>
+        <li><a href="mailto:mey@meynewyork.com">mey@meynewyork.com</a></li>
+        <li><a href="https://www.instagram.com/meynewyork/" target="_blank">@meynewyork</a></li>
+        <li><a href="https://squareup.com/appointments/book/meynewyork" target="_blank">Book Appointment</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2024 MEY New York. All rights reserved.</span>
+    <a href="https://www.instagram.com/meynewyork/" target="_blank" class="footer-ig">Instagram ↗</a>
+  </div>
+</footer>
+
+<script>
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => { nav.classList.toggle('scrolled', window.scrollY > 60); });
+if(window.scrollY === 0) nav.classList.add('scrolled');
+function toggleMenu() { document.getElementById('navLinks').classList.toggle('open'); }
+const revealEls = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+}, { threshold: 0.12 });
+revealEls.forEach(el => observer.observe(el));
+</script>
+</body>
+</html>

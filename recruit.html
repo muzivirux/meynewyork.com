@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Join Our Team — MEY New York</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .recruit-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center; padding: 8rem 4rem; }
+    .recruit-intro img { width: 100%; aspect-ratio: 3/4; object-fit: cover; }
+    .recruit-body p { color: var(--muted); line-height: 2; margin-bottom: 1.25rem; font-size: 0.95rem; }
+    .perks { background: var(--black); padding: 8rem 4rem; }
+    .perks .section-title { color: var(--white); }
+    .perks-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1px; margin-top: 4rem; }
+    .perk-card { padding: 3rem 2.5rem; background: rgba(255,255,255,0.03); border: 1px solid var(--border); transition: background var(--transition); }
+    .perk-card:hover { background: rgba(201,169,110,0.07); }
+    .perk-icon { font-size: 2rem; color: var(--gold); margin-bottom: 1rem; }
+    .perk-title { font-family: var(--font-display); font-size: 1.4rem; color: var(--white); margin-bottom: 0.75rem; }
+    .perk-text { font-size: 0.82rem; color: rgba(250,250,247,0.45); line-height: 1.8; }
+    .positions { padding: 8rem 4rem; background: var(--cream); }
+    .position-list { display: flex; flex-direction: column; gap: 1px; margin-top: 4rem; max-width: 800px; }
+    .position-card { background: var(--white); padding: 2.5rem; border-left: 3px solid var(--gold); transition: transform var(--transition); }
+    .position-card:hover { transform: translateX(4px); }
+    .position-title { font-family: var(--font-display); font-size: 1.6rem; margin-bottom: 0.25rem; }
+    .position-type { font-size: 0.6rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); margin-bottom: 1rem; }
+    .position-desc { font-size: 0.88rem; color: var(--muted); line-height: 1.8; }
+    .apply-section { padding: 8rem 4rem; background: var(--white); }
+    .apply-inner { max-width: 700px; }
+    .apply-inner p { color: var(--muted); line-height: 2; margin-bottom: 1.5rem; }
+    @media (max-width: 900px) {
+      .recruit-intro { grid-template-columns: 1fr; padding: 5rem 2rem; gap: 3rem; }
+      .perks { padding: 5rem 2rem; }
+      .positions { padding: 5rem 2rem; }
+      .apply-section { padding: 5rem 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="nav scrolled" id="nav">
+  <a href="index.html" class="nav-logo-text">MEY</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="index.html#stylists">Stylists</a></li>
+    <li><a href="index.html#pricing">Pricing</a></li>
+    <li><a href="policy.html">Policy</a></li>
+    <li><a href="recruit.html">Recruit</a></li>
+    <li><a href="events.html">Events</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+    <li><a href="https://squareup.com/appointments/book/meynewyork" target="_blank" class="nav-book">Book Now</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-grid"></div>
+  <div class="page-hero-content">
+    <p class="page-hero-eyebrow">Careers at MEY</p>
+    <h1 class="page-hero-title">Join Our <em>Team</em></h1>
+  </div>
+</div>
+
+<div class="recruit-intro">
+  <div class="reveal">
+    <img src="https://meynewyork.com/wp-content/uploads/2024/07/image00001-7-scaled.jpg" alt="MEY Salon Team" />
+  </div>
+  <div class="recruit-body reveal reveal-delay-2">
+    <p class="section-label">Grow With Us</p>
+    <h2 class="section-title">Be part of something <em>special</em></h2>
+    <div class="section-divider"></div>
+    <p>MEY New York is a growing, fully-booked boutique salon in the heart of New York City's East Village. As our team continues to expand, we are looking for passionate, skilled hair stylists to grow with us — whether you're based in NYC, another U.S. state, or even an international country.</p>
+    <p>We don't just hire stylists — we invest in people. We support visa acquisition and license processes for international candidates, and we are committed to creating an environment where every team member can thrive creatively and professionally.</p>
+    <p>If the idea of working in a tight-knit Japanese-owned salon in New York City excites you, we'd love to hear from you.</p>
+    <a href="#apply" class="btn-primary">Apply Now</a>
+  </div>
+</div>
+
+<div class="perks reveal">
+  <div class="perks" style="padding:0;">
+  <section class="perks">
+  <div class="text-center reveal">
+    <p class="section-label" style="color:var(--gold);">Why MEY</p>
+    <h2 class="section-title" style="color:var(--white);">What We <em>Offer</em></h2>
+    <div class="section-divider" style="margin:0 auto 1rem;"></div>
+  </div>
+  <div class="perks-grid">
+    <div class="perk-card reveal">
+      <div class="perk-icon">🗽</div>
+      <h3 class="perk-title">New York City</h3>
+      <p class="perk-text">Work at the center of the world's most dynamic city. Our East Village location puts you in the heart of NYC's creative scene.</p>
+    </div>
+    <div class="perk-card reveal reveal-delay-1">
+      <div class="perk-icon">🌏</div>
+      <h3 class="perk-title">Visa Support</h3>
+      <p class="perk-text">We support visa acquisition and licensing processes for international candidates. Your location doesn't have to be a barrier.</p>
+    </div>
+    <div class="perk-card reveal reveal-delay-2">
+      <div class="perk-icon">✦</div>
+      <h3 class="perk-title">Creative Freedom</h3>
+      <p class="perk-text">We encourage bold creative expression. Our team works on everything from precision Japanese cuts to avant-garde color transformations.</p>
+    </div>
+    <div class="perk-card reveal reveal-delay-3">
+      <div class="perk-icon">🤝</div>
+      <h3 class="perk-title">Team Culture</h3>
+      <p class="perk-text">We are a close-knit team that genuinely looks out for each other. MEY is a family, and we want every team member to feel that.</p>
+    </div>
+    <div class="perk-card reveal reveal-delay-4">
+      <div class="perk-icon">📈</div>
+      <h3 class="perk-title">Growth Path</h3>
+      <p class="perk-text">Clear progression from Assistant to Stylist to Director. We invest in your development and celebrate your milestones.</p>
+    </div>
+    <div class="perk-card reveal">
+      <div class="perk-icon">🎉</div>
+      <h3 class="perk-title">Community Events</h3>
+      <p class="perk-text">Pop-ups, DJ sets, community gatherings — MEY is more than a salon. Our team is part of something exciting and growing.</p>
+    </div>
+  </div>
+  </section>
+  </div>
+</div>
+
+<section class="positions">
+  <div class="reveal">
+    <p class="section-label">Open Roles</p>
+    <h2 class="section-title">Current <em>Openings</em></h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="position-list">
+    <div class="position-card reveal">
+      <h3 class="position-title">Hair Stylist — NYC</h3>
+      <p class="position-type">Full-Time · New York, NY</p>
+      <p class="position-desc">We are looking for licensed hair stylists based in NYC who are passionate about their craft and ready to join a high-energy, creative team. Experience with Japanese hair techniques is a plus but not required.</p>
+    </div>
+    <div class="position-card reveal reveal-delay-1">
+      <h3 class="position-title">Hair Stylist — US States</h3>
+      <p class="position-type">Full-Time · Relocation Considered</p>
+      <p class="position-desc">Licensed stylists in other U.S. states interested in relocating to New York City are welcome to apply. We can help guide you through the process of getting your New York cosmetology license.</p>
+    </div>
+    <div class="position-card reveal reveal-delay-2">
+      <h3 class="position-title">International Hair Stylist</h3>
+      <p class="position-type">Full-Time · Visa Sponsorship Available</p>
+      <p class="position-desc">Are you a talented stylist located outside the United States? We actively support international candidates with visa acquisition and license processes. Apply and let's talk about how to make this work.</p>
+    </div>
+  </div>
+</section>
+
+<section class="apply-section" id="apply">
+  <div class="apply-inner reveal">
+    <p class="section-label">Ready to Apply?</p>
+    <h2 class="section-title">Start Your <em>Journey</em></h2>
+    <div class="section-divider"></div>
+    <p>To apply, send your <strong>CV / résumé</strong> and a <strong>cover letter</strong> (or a brief introduction about yourself and your work) to:</p>
+    <a href="mailto:mey@meynewyork.com" class="btn-primary" style="display:inline-block;margin-bottom:2rem;">mey@meynewyork.com</a>
+    <p>Please include portfolio images or a link to your Instagram if available. We look forward to hearing from you.</p>
+    <p>You can also follow us and send a DM on Instagram: <a href="https://www.instagram.com/meynewyork/" target="_blank" style="color:var(--gold);">@meynewyork</a></p>
+    <div style="margin-top:3rem; padding:2rem; background:var(--cream); border-left:2px solid var(--gold);">
+      <strong style="display:block;margin-bottom:0.5rem;font-size:0.8rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold);">More details</strong>
+      <p style="margin:0;font-size:0.88rem;color:var(--muted);">Full recruitment details are available on our website. If you have any questions before applying, feel free to email us. We respond to all applications within a few business days.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand-name">MEY New York</div>
+      <p class="footer-tagline">"Warm in spirit,<br>cool in style"</p>
+    </div>
+    <div>
+      <p class="footer-col-title">Navigate</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="index.html#stylists">Our Stylists</a></li>
+        <li><a href="index.html#pricing">Pricing</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-col-title">Info</p>
+      <ul class="footer-links">
+        <li><a href="policy.html">Salon Policy</a></li>
+        <li><a href="bykarte.html">BYKARTE Treatment</a></li>
+        <li><a href="recruit.html">Join Our Team</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-col-title">Visit Us</p>
+      <ul class="footer-links">
+        <li><a href="#">90 E 3rd St, NY 10003</a></li>
+        <li><a href="mailto:mey@meynewyork.com">mey@meynewyork.com</a></li>
+        <li><a href="https://www.instagram.com/meynewyork/" target="_blank">@meynewyork</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2024 MEY New York. All rights reserved.</span>
+    <a href="https://www.instagram.com/meynewyork/" target="_blank" class="footer-ig">Instagram ↗</a>
+  </div>
+</footer>
+
+<script>
+function toggleMenu() { document.getElementById('navLinks').classList.toggle('open'); }
+const revealEls = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+}, { threshold: 0.1 });
+revealEls.forEach(el => observer.observe(el));
+</script>
+</body>
+</html>

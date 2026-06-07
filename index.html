@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MEY New York — Warm in Spirit, Cool in Style</title>
+  <meta name="description" content="MEY New York is a Japanese-owned hair salon located in the East Village, Manhattan. Expert hair cutting, coloring, perms, treatments, and nail services." />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Page-specific additions */
+    .hero-img-collage {
+      position: absolute; right: 0; top: 0; bottom: 0; width: 42%;
+      display: grid; grid-template-rows: 1fr 1fr; gap: 2px; opacity: 0.35;
+      overflow: hidden;
+    }
+    .hero-img-collage img { width: 100%; height: 100%; object-fit: cover; }
+    .bykarte-banner {
+      background: linear-gradient(90deg, var(--gold-dark), var(--gold));
+      padding: 0.8rem 4rem; display: flex; align-items: center; gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .bykarte-banner p { color: var(--black); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.05em; }
+    .bykarte-banner a { color: var(--black); font-weight: 600; text-decoration: underline; }
+    .bykarte-x { background: none; border: none; color: var(--black); cursor: pointer; font-size: 1rem; margin-left: auto; }
+    .marquee-wrap {
+      overflow: hidden; background: var(--cream); padding: 1.2rem 0;
+      border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+    }
+    .marquee-track {
+      display: flex; gap: 4rem; white-space: nowrap;
+      animation: marquee 30s linear infinite;
+    }
+    .marquee-item {
+      font-family: var(--font-display); font-size: 1.1rem; font-style: italic;
+      color: var(--muted); letter-spacing: 0.05em; flex-shrink: 0;
+    }
+    .marquee-dot { color: var(--gold); margin-left: 4rem; }
+    @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    .treatment-highlight {
+      display: grid; grid-template-columns: 1fr 1fr; background: var(--black); overflow: hidden;
+    }
+    .treatment-img {
+      aspect-ratio: 4/3; overflow: hidden;
+    }
+    .treatment-img img { width: 100%; height: 100%; object-fit: cover; opacity: 0.7; }
+    .treatment-content {
+      padding: 5rem 4rem; display: flex; flex-direction: column; justify-content: center;
+    }
+    .treatment-content .section-label { color: var(--gold); }
+    .treatment-content .section-title { color: var(--white); }
+    .treatment-content p { color: rgba(250,250,247,0.6); line-height: 2; margin-bottom: 2rem; font-size: 0.9rem; }
+    @media (max-width: 768px) {
+      .hero-img-collage { display: none; }
+      .bykarte-banner { padding: 0.8rem 1.5rem; }
+      .treatment-highlight { grid-template-columns: 1fr; }
+      .treatment-content { padding: 3rem 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ANNOUNCEMENT BANNER -->
+<!-- <div class="bykarte-banner" id="banner">
+  <p>✨ New: <strong>BYKARTE Treatment</strong> — exclusive Japanese salon treatment now available. <a href="bykarte.html">Learn more →</a></p>
+  <button class="bykarte-x" onclick="document.getElementById('banner').style.display='none'">✕</button>
+</div> -->
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <a href="index.html" class="nav-logo-text">MEY</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="index.html#stylists">Stylists</a></li>
+    <li><a href="index.html#pricing">Pricing</a></li>
+    <li><a href="policy.html">Policy</a></li>
+    <li><a href="recruit.html">Recruit</a></li>
+    <li><a href="events.html">Events</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+    <li><a href="https://squareup.com/appointments/book/meynewyork" target="_blank" class="nav-book">Book Now</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-img-collage">
+    <img src="https://meynewyork.com/wp-content/uploads/2024/07/image00001-7-scaled.jpg" alt="Salon interior" />
+    <img src="https://meynewyork.com/wp-content/uploads/2024/07/image00004-262x393.jpg" alt="Stylist" />
+  </div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">New York City · East Village · Est. 2018</p>
+    <h1 class="hero-title">MEY<br><em>New York</em></h1>
+    <p class="hero-tagline">"Warm in spirit, cool in style"</p>
+    <div class="hero-ctas">
+      <a href="https://squareup.com/appointments/book/meynewyork" target="_blank" class="btn-primary">Book Appointment</a>
+      <a href="#stylists" class="btn-outline">Meet Our Stylists</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span class="marquee-item">Hair Cutting</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">Japanese Straight Perm</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">Balayage & Ombré</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">Highlights</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">BYKARTE Treatment</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">Nail Art</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">Olaplex</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">Hair Coloring</span><span class="marquee-dot">✦</span>
+    <!-- duplicate for loop -->
+    <span class="marquee-item">Hair Cutting</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">Japanese Straight Perm</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">Balayage & Ombré</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">Highlights</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">BYKARTE Treatment</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">Nail Art</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">Olaplex</span><span class="marquee-dot">✦</span>
+    <span class="marquee-item">Hair Coloring</span><span class="marquee-dot">✦</span>
+  </div>
+</div>
+
+<!-- ABOUT STRIP -->
+<div class="about-strip reveal">
+  <div class="about-strip-text">
+    <p class="section-label">About MEY</p>
+    <h2 class="section-title" style="color:var(--white);">Japanese craft <em>meets</em><br>New York edge</h2>
+    <div class="section-divider"></div>
+    <p>MEY New York is a Japanese-owned boutique hair salon nestled in the heart of the East Village. Our team of skilled stylists brings together the precision of Japanese hair techniques with the bold creativity of New York style. We are proud to be one of only a few salons in NYC selected by Hoyu to carry the exclusive BYKARTE treatment.</p>
+  </div>
+  <div class="about-strip-stats">
+    <div class="stat"><div class="stat-num">6+</div><div class="stat-label">Years in NYC</div></div>
+    <div class="stat"><div class="stat-num">5</div><div class="stat-label">Expert Stylists</div></div>
+    <div class="stat"><div class="stat-num">7</div><div class="stat-label">Days a Week*</div></div>
+    <div class="stat"><div class="stat-num">1</div><div class="stat-label">Location, E. Village</div></div>
+  </div>
+</div>
+
+<!-- STYLISTS -->
+<section class="stylists" id="stylists">
+  <div class="text-center reveal">
+    <p class="section-label">Our Team</p>
+    <h2 class="section-title">Meet the <em>Stylists</em></h2>
+    <div class="section-divider"></div>
+    <p class="section-intro">Each of our stylists brings a unique vision and deep expertise. Together, we are MEY.</p>
+  </div>
+  <div class="stylists-grid">
+    <div class="stylist-card reveal">
+      <img class="stylist-img" src="https://meynewyork.com/wp-content/uploads/2024/07/image00004-262x393.jpg" alt="Suguru" loading="lazy" />
+      <div class="stylist-overlay"></div>
+      <div class="stylist-info">
+        <h3 class="stylist-name">Suguru</h3>
+        <p class="stylist-role">Owner Stylist</p>
+      </div>
+    </div>
+    <div class="stylist-card reveal reveal-delay-1">
+      <img class="stylist-img" src="https://meynewyork.com/wp-content/uploads/2024/07/image00001-10-262x374.jpg" alt="Nozomi" loading="lazy" />
+      <div class="stylist-overlay"></div>
+      <div class="stylist-info">
+        <h3 class="stylist-name">Nozomi</h3>
+        <p class="stylist-role">Master Stylist</p>
+        <p class="stylist-note">Tuesday, Thursday & Saturday. DM or email for availability.</p>
+      </div>
+    </div>
+    <div class="stylist-card reveal reveal-delay-2">
+      <img class="stylist-img" src="https://meynewyork.com/wp-content/uploads/2024/07/image00002-262x393.jpg" alt="Kiyo" loading="lazy" />
+      <div class="stylist-overlay"></div>
+      <div class="stylist-info">
+        <h3 class="stylist-name">Kiyo</h3>
+        <p class="stylist-role">Master Stylist</p>
+      </div>
+    </div>
+    <div class="stylist-card reveal reveal-delay-3">
+      <img class="stylist-img" src="https://meynewyork.com/wp-content/uploads/2024/07/image00003-262x393.jpg" alt="Masa" loading="lazy" />
+      <div class="stylist-overlay"></div>
+      <div class="stylist-info">
+        <h3 class="stylist-name">Masa</h3>
+        <p class="stylist-role">Director Stylist</p>
+      </div>
+    </div>
+    <div class="stylist-card reveal reveal-delay-4">
+      <img class="stylist-img" src="https://meynewyork.com/wp-content/uploads/2024/07/S__10117250-262x388.jpg" alt="Gon" loading="lazy" />
+      <div class="stylist-overlay"></div>
+      <div class="stylist-info">
+        <h3 class="stylist-name">Gon</h3>
+        <p class="stylist-role">Vice President</p>
+        <p class="stylist-note">Tuesdays, Saturdays & Sundays (sometimes Mon & Fri too).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BYKARTE HIGHLIGHT -->
+<div class="treatment-highlight reveal">
+  <div class="treatment-img">
+    <img src="https://meynewyork.com/wp-content/uploads/2024/07/image00001-7-scaled.jpg" alt="BYKARTE Treatment" />
+  </div>
+  <div class="treatment-content">
+    <p class="section-label">Exclusive Treatment</p>
+    <h2 class="section-title">BYKARTE<br><em>Treatment</em></h2>
+    <div class="section-divider"></div>
+    <p>We are one of only a handful of salons in New York City selected by Hoyu — a major Japanese cosmetic company — to carry the exclusive BYKARTE 5-step salon treatment. Deep nourishment, lasting results, and a mini shampoo & treatment included in every service.</p>
+    <a href="bykarte.html" class="btn-outline" style="display:inline-block;">Learn More</a>
+  </div>
+</div>
+
+<!-- PRICING -->
+<section class="pricing" id="pricing">
+  <div class="reveal">
+    <p class="section-label">Services & Fees</p>
+    <h2 class="section-title">Our <em>Pricing</em></h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="pricing-notice reveal">
+    <strong>Please Note:</strong> Prices may vary based on time, work required, and your stylist. For color and chemical services, please email us photos of your current hair and desired look for a more accurate quote. See Square when booking for exact menu prices.
+  </div>
+  <div class="pricing-tabs reveal">
+    <button class="price-tab active" onclick="showTab('cut')">Cut</button>
+    <button class="price-tab" onclick="showTab('color')">Color</button>
+    <button class="price-tab" onclick="showTab('perm')">Perm</button>
+    <button class="price-tab" onclick="showTab('care')">Hair Care</button>
+    <button class="price-tab" onclick="showTab('nail')">Nail</button>
+  </div>
+
+  <div id="tab-cut" class="price-panel active reveal">
+    <ul class="price-list">
+      <li class="price-item"><div><div class="price-name">Owner's Haircut</div></div><div class="price-amount">$200–$250</div></li>
+      <li class="price-item"><div><div class="price-name">Master's Haircut</div></div><div class="price-amount">$160–$180</div></li>
+      <li class="price-item"><div><div class="price-name">Director's Haircut</div></div><div class="price-amount">$120–$160</div></li>
+      <li class="price-item"><div><div class="price-name">Bangs Cut</div><div class="price-sub">Front part only. Side parts up to +$85 extra.</div></div><div class="price-amount">$30–$85</div></li>
+    </ul>
+  </div>
+
+  <div id="tab-color" class="price-panel reveal">
+    <ul class="price-list">
+      <li class="price-item"><div class="price-name">Roots Touch Up</div><div class="price-amount">$140+</div></li>
+      <li class="price-item"><div class="price-name">Single Color</div><div class="price-amount">$150+</div></li>
+      <li class="price-item"><div class="price-name">Full Highlights</div><div class="price-amount">$250+</div></li>
+      <li class="price-item"><div class="price-name">Partial Highlights</div><div class="price-amount">$220+</div></li>
+      <li class="price-item"><div class="price-name">Ombré / Balayage</div><div class="price-amount">$250+</div></li>
+      <li class="price-item"><div class="price-name">Bleach — Long Hair</div><div class="price-amount">$250+</div></li>
+      <li class="price-item"><div class="price-name">Bleach — Medium Hair</div><div class="price-amount">$225+</div></li>
+      <li class="price-item"><div class="price-name">Bleach — Short Hair</div><div class="price-amount">$210+</div></li>
+      <li class="price-item"><div class="price-name">Bleach Roots Touch Up</div><div class="price-amount">$230+</div></li>
+    </ul>
+  </div>
+
+  <div id="tab-perm" class="price-panel reveal">
+    <ul class="price-list">
+      <li class="price-item"><div class="price-name">Perm (Cold Perm)</div><div class="price-amount">$180+</div></li>
+      <li class="price-item"><div class="price-name">Japanese Straight Perm — Full</div><div class="price-amount">$410+</div></li>
+      <li class="price-item"><div class="price-name">Japanese Straight Perm — Roots Touch Up</div><div class="price-amount">$360+</div></li>
+    </ul>
+  </div>
+
+  <div id="tab-care" class="price-panel reveal">
+    <ul class="price-list">
+      <li class="price-item"><div><div class="price-name">BYKARTE Treatment (5 Steps)</div><div class="price-sub">Mini shampoo & treatment included. Exclusive Hoyu treatment.</div></div><div class="price-amount">$140</div></li>
+      <li class="price-item"><div><div class="price-name">Platinum 5-Step Deep Moisturizing</div><div class="price-sub">+$10 long hair, +$20 super long hair.</div></div><div class="price-amount">$120</div></li>
+      <li class="price-item"><div class="price-name">Olaplex Treatment</div><div class="price-amount">$70</div></li>
+      <li class="price-item"><div class="price-name">3-Step Deep Moisturizing Treatment</div><div class="price-amount">$70</div></li>
+    </ul>
+  </div>
+
+  <div id="tab-nail" class="price-panel reveal">
+    <ul class="price-list">
+      <li class="price-item"><div><div class="price-name">Artist's Choice</div><div class="price-sub">Design selected by artist after consultation, from our design book.</div></div><div class="price-amount">$140</div></li>
+      <li class="price-item"><div><div class="price-name">Gesture</div><div class="price-sub">French manicure or art on 2–3 nails per hand.</div></div><div class="price-amount">$130</div></li>
+      <li class="price-item"><div><div class="price-name">Composition</div><div class="price-sub">Complex art on 2–3 nails (magnet gel, chrome, glitter).</div></div><div class="price-amount">$155</div></li>
+      <li class="price-item"><div><div class="price-name">Elaboration</div><div class="price-sub">Detailed art on 3–1 nails (magnet gel, chrome, glitter, studs, gems).</div></div><div class="price-amount">$170</div></li>
+      <li class="price-item"><div><div class="price-name">Full Set</div><div class="price-sub">Unlimited art on all nails.</div></div><div class="price-amount">$190</div></li>
+      <li class="price-item"><div><div class="price-name">Accent</div><div class="price-sub">Magnet, chrome, ombré, or small accent on 1 nail per hand.</div></div><div class="price-amount">$115</div></li>
+      <li class="price-item"><div><div class="price-name">One Color</div><div class="price-sub">Single-color gel from regular collection. Up to 2 colors; +$2 per additional.</div></div><div class="price-amount">$95</div></li>
+    </ul>
+  </div>
+
+  <div style="margin-top:3rem;" class="reveal">
+    <a href="https://squareup.com/appointments/book/meynewyork" target="_blank" class="btn-primary">Book Your Appointment</a>
+  </div>
+</section>
+
+<!-- THINGS TO KEEP IN MIND -->
+<section class="notice-section" id="policy">
+  <div class="text-center reveal">
+    <p class="section-label">Before You Visit</p>
+    <h2 class="section-title" style="color:var(--white);">Things to <em>Keep in Mind</em></h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="notice-grid">
+    <a href="policy.html#services" class="notice-card reveal">
+      <div class="notice-icon">✂</div>
+      <h3 class="notice-title">Description of Services</h3>
+      <p class="notice-desc">Understand what each service entails and how we work to achieve your desired look.</p>
+    </a>
+    <a href="policy.html#cancellation" class="notice-card reveal reveal-delay-1">
+      <div class="notice-icon">📅</div>
+      <h3 class="notice-title">Cancellation & Reschedule</h3>
+      <p class="notice-desc">Our cancellation and rescheduling policy — please review before booking.</p>
+    </a>
+    <a href="policy.html#color" class="notice-card reveal reveal-delay-2">
+      <div class="notice-icon">🎨</div>
+      <h3 class="notice-title">Color Service Guidelines</h3>
+      <p class="notice-desc">Important information for clients booking color appointments at MEY.</p>
+    </a>
+    <a href="policy.html#payment" class="notice-card reveal reveal-delay-3">
+      <div class="notice-icon">💳</div>
+      <h3 class="notice-title">Payment Procedures</h3>
+      <p class="notice-desc">How we handle payments — accepted methods and checkout process.</p>
+    </a>
+    <a href="policy.html#refund" class="notice-card reveal reveal-delay-4">
+      <div class="notice-icon">↩</div>
+      <h3 class="notice-title">Refund Policy</h3>
+      <p class="notice-desc">Our refund policy and how we handle service satisfaction concerns.</p>
+    </a>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="instagram" id="instagram">
+  <div class="ig-feed-cta reveal">
+    <div>
+      <p class="section-label">Follow Along</p>
+      <h2 class="section-title">On <em>Instagram</em></h2>
+    </div>
+    <div>
+      <div class="ig-handle">@meynewyork</div>
+      <a href="https://www.instagram.com/meynewyork/" target="_blank" class="ig-follow">Follow Us ↗</a>
+    </div>
+  </div>
+  <div class="ig-grid reveal">
+    <div class="ig-item">
+      <img src="https://meynewyork.com/wp-content/uploads/2024/07/image00001-7-scaled.jpg" alt="MEY Instagram" loading="lazy" />
+      <div class="ig-item-overlay">Salon Vibes</div>
+    </div>
+    <div class="ig-item">
+      <img src="https://meynewyork.com/wp-content/uploads/2024/07/image00004-262x393.jpg" alt="MEY Instagram" loading="lazy" />
+      <div class="ig-item-overlay">Expert Styling</div>
+    </div>
+    <div class="ig-item">
+      <img src="https://meynewyork.com/wp-content/uploads/2024/07/image00002-262x393.jpg" alt="MEY Instagram" loading="lazy" />
+      <div class="ig-item-overlay">Master Craft</div>
+    </div>
+    <div class="ig-item">
+      <img src="https://meynewyork.com/wp-content/uploads/2024/07/image00003-262x393.jpg" alt="MEY Instagram" loading="lazy" />
+      <div class="ig-item-overlay">New Looks</div>
+    </div>
+    <div class="ig-item">
+      <img src="https://meynewyork.com/wp-content/uploads/2024/07/S__10117250-262x388.jpg" alt="MEY Instagram" loading="lazy" />
+      <div class="ig-item-overlay">The Team</div>
+    </div>
+    <div class="ig-item">
+      <img src="https://meynewyork.com/wp-content/uploads/2024/07/image00001-7-scaled.jpg" alt="MEY Instagram" loading="lazy" style="filter:grayscale(50%);" />
+      <div class="ig-item-overlay">East Village NYC</div>
+    </div>
+    <div class="ig-item">
+      <img src="https://meynewyork.com/wp-content/uploads/2024/07/image00004-262x393.jpg" alt="MEY Instagram" loading="lazy" style="filter:sepia(30%);" />
+      <div class="ig-item-overlay">Hair Art</div>
+    </div>
+    <div class="ig-item">
+      <img src="https://meynewyork.com/wp-content/uploads/2024/07/image00002-262x393.jpg" alt="MEY Instagram" loading="lazy" />
+      <div class="ig-item-overlay">Color Work</div>
+    </div>
+  </div>
+  <div style="text-align:center; margin-top:3rem;" class="reveal">
+    <a href="https://www.instagram.com/meynewyork/" target="_blank" class="btn-outline" style="color:var(--black);border-color:rgba(0,0,0,0.2);">View More on Instagram ↗</a>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="location" id="location">
+  <div class="location-inner">
+    <div class="reveal">
+      <p class="section-label">Find Us</p>
+      <h2 class="section-title">Our <em>Location</em></h2>
+      <div class="section-divider"></div>
+      <div class="location-item">
+        <div class="location-item-label">Address</div>
+        <div class="location-item-value">90 East 3rd Street<br>New York, NY 10003<br>(East Village, Manhattan)</div>
+      </div>
+      <div class="location-item">
+        <div class="location-item-label">Hours</div>
+        <div class="hours-grid">
+          <span class="hours-day">Monday</span><span class="hours-time">Open</span>
+          <span class="hours-day">Tuesday</span><span class="hours-time">Open</span>
+          <span class="hours-day">Wednesday</span><span class="hours-time">Closed ✕</span>
+          <span class="hours-day">Thursday</span><span class="hours-time">Open</span>
+          <span class="hours-day">Friday</span><span class="hours-time">Open</span>
+          <span class="hours-day">Saturday</span><span class="hours-time">Open</span>
+          <span class="hours-day">Sunday</span><span class="hours-time">Open</span>
+        </div>
+      </div>
+      <div class="location-item">
+        <div class="location-item-label">Contact</div>
+        <div class="location-item-value"><a href="mailto:mey@meynewyork.com" style="color:var(--gold);">mey@meynewyork.com</a></div>
+      </div>
+      <div class="location-item">
+        <div class="location-item-label">Note</div>
+        <div class="location-item-value" style="font-size:0.82rem;color:var(--muted);">Phone calls unavailable most days. Please email or DM us for appointment changes.</div>
+      </div>
+    </div>
+    <div class="location-map reveal reveal-delay-2">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3023.7839890635!2d-73.9882498!3d40.7247!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25980caa45e8f%3A0x1234567890abcdef!2s90%20E%203rd%20St%2C%20New%20York%2C%20NY%2010003!5e0!3m2!1sen!2sus!4v1620000000000"
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        title="MEY New York Location"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    <div class="reveal">
+      <p class="section-label">Get In Touch</p>
+      <h2 class="section-title" style="color:var(--white);">Contact <em>Us</em></h2>
+      <div class="section-divider"></div>
+      <form onsubmit="handleForm(event)">
+        <div class="form-group">
+          <label class="form-label">Your Name</label>
+          <input class="form-input" type="text" placeholder="Full name" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email Address</label>
+          <input class="form-input" type="email" placeholder="your@email.com" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Service Interest</label>
+          <select class="form-input">
+            <option value="">Select a service...</option>
+            <option>Haircut</option>
+            <option>Color Service</option>
+            <option>Perm / Straightening</option>
+            <option>BYKARTE Treatment</option>
+            <option>Nail Service</option>
+            <option>General Inquiry</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Message</label>
+          <textarea class="form-input" placeholder="Tell us what you're looking for..."></textarea>
+        </div>
+        <button type="submit" class="btn-submit">Send Message</button>
+      </form>
+    </div>
+    <div class="reveal reveal-delay-2">
+      <div class="contact-info-item" style="margin-top:4rem;">
+        <div class="contact-info-label">Address</div>
+        <div class="contact-info-value">90 East 3rd Street<br>New York, NY 10003</div>
+      </div>
+      <div class="contact-info-item">
+        <div class="contact-info-label">Email</div>
+        <div class="contact-info-value"><a href="mailto:mey@meynewyork.com">mey@meynewyork.com</a></div>
+      </div>
+      <div class="contact-info-item">
+        <div class="contact-info-label">Instagram</div>
+        <div class="contact-info-value"><a href="https://www.instagram.com/meynewyork/" target="_blank">@meynewyork</a><br><a href="https://www.instagram.com/meynewyork_base/" target="_blank">@meynewyork_base</a> (Basement Vintage Store)</div>
+      </div>
+      <div class="contact-info-item">
+        <div class="contact-info-label">Hours</div>
+        <div class="contact-info-value">Mon – Tue, Thu – Sun: Open<br>Wednesday: Closed<br><br><small style="color:rgba(250,250,247,0.3);">Phone unavailable most hours. Email preferred.</small></div>
+      </div>
+      <div style="margin-top:3rem;">
+        <a href="https://squareup.com/appointments/book/meynewyork" target="_blank" class="btn-primary">Book Online Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand-name">MEY New York</div>
+      <p class="footer-tagline">"Warm in spirit,<br>cool in style"</p>
+    </div>
+    <div>
+      <p class="footer-col-title">Navigate</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="index.html#stylists">Our Stylists</a></li>
+        <li><a href="index.html#pricing">Pricing</a></li>
+        <li><a href="events.html">Events</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-col-title">Info</p>
+      <ul class="footer-links">
+        <li><a href="policy.html">Salon Policy</a></li>
+        <li><a href="bykarte.html">BYKARTE Treatment</a></li>
+        <li><a href="recruit.html">Join Our Team</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-col-title">Visit Us</p>
+      <ul class="footer-links">
+        <li><a href="#">90 E 3rd St, NY 10003</a></li>
+        <li><a href="mailto:mey@meynewyork.com">mey@meynewyork.com</a></li>
+        <li><a href="https://www.instagram.com/meynewyork/" target="_blank">@meynewyork</a></li>
+        <li><a href="https://squareup.com/appointments/book/meynewyork" target="_blank">Book Appointment</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2024 MEY New York. All rights reserved.</span>
+    <a href="https://www.instagram.com/meynewyork/" target="_blank" class="footer-ig">Instagram ↗</a>
+  </div>
+</footer>
+
+<script>
+// Nav scroll
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 60);
+});
+
+// Hamburger
+function toggleMenu() {
+  document.getElementById('navLinks').classList.toggle('open');
+}
+
+// Pricing tabs
+function showTab(name) {
+  document.querySelectorAll('.price-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.price-tab').forEach(t => t.classList.remove('active'));
+  document.getElementById('tab-' + name).classList.add('active');
+  event.target.classList.add('active');
+}
+
+// Scroll reveal
+const revealEls = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+}, { threshold: 0.12 });
+revealEls.forEach(el => observer.observe(el));
+
+// Contact form
+function handleForm(e) {
+  e.preventDefault();
+  const btn = e.target.querySelector('.btn-submit');
+  btn.textContent = 'Message Sent ✓';
+  btn.style.background = 'var(--gold)';
+  btn.style.color = 'var(--black)';
+  btn.disabled = true;
+}
+</script>
+</body>
+</html>

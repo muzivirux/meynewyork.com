@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Events & Seminars — MEY New York</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .events-wrap { padding: 6rem 4rem; max-width: 1200px; margin: 0 auto; }
+    .events-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 2rem; margin-top: 4rem; }
+    .event-card { border: 1px solid var(--border); overflow: hidden; }
+    .event-img { aspect-ratio: 16/9; overflow: hidden; }
+    .event-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
+    .event-card:hover .event-img img { transform: scale(1.05); }
+    .event-body { padding: 2rem; }
+    .event-date { font-size: 0.6rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.5rem; }
+    .event-title { font-family: var(--font-display); font-size: 1.6rem; margin-bottom: 0.75rem; font-weight: 300; }
+    .event-desc { font-size: 0.85rem; color: var(--muted); line-height: 1.8; margin-bottom: 1.25rem; }
+    .event-tag {
+      display: inline-block; font-size: 0.6rem; letter-spacing: 0.15em; text-transform: uppercase;
+      background: var(--cream); color: var(--gold); padding: 0.3rem 0.8rem;
+      border: 1px solid var(--gold-light);
+    }
+    .past-section { background: var(--cream); padding: 6rem 4rem; }
+    .past-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; margin-top: 3rem; }
+    .past-card { background: var(--white); padding: 2rem; }
+    .past-title { font-family: var(--font-display); font-size: 1.3rem; margin-bottom: 0.5rem; }
+    .past-date { font-size: 0.72rem; color: var(--gold); letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 0.75rem; }
+    .past-desc { font-size: 0.82rem; color: var(--muted); line-height: 1.7; }
+    @media (max-width: 768px) {
+      .events-wrap { padding: 4rem 1.5rem; }
+      .past-section { padding: 4rem 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="nav scrolled" id="nav">
+  <a href="index.html" class="nav-logo-text">MEY</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="index.html#stylists">Stylists</a></li>
+    <li><a href="index.html#pricing">Pricing</a></li>
+    <li><a href="policy.html">Policy</a></li>
+    <li><a href="recruit.html">Recruit</a></li>
+    <li><a href="events.html">Events</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+    <li><a href="https://squareup.com/appointments/book/meynewyork" target="_blank" class="nav-book">Book Now</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-grid"></div>
+  <div class="page-hero-content">
+    <p class="page-hero-eyebrow">Community & Culture</p>
+    <h1 class="page-hero-title">Events & <em>Seminars</em></h1>
+  </div>
+</div>
+
+<div class="events-wrap">
+  <div class="reveal">
+    <p class="section-label">Upcoming</p>
+    <h2 class="section-title">What's <em>Coming</em></h2>
+    <div class="section-divider"></div>
+    <p class="section-intro">MEY is more than a salon — we build community through events, pop-ups, and creative collaborations. Stay tuned for what's next.</p>
+  </div>
+  <div class="events-grid">
+    <div class="event-card reveal">
+      <div class="event-img">
+        <img src="https://meynewyork.com/wp-content/uploads/2024/07/image00001-7-scaled.jpg" alt="New Project" />
+      </div>
+      <div class="event-body">
+        <p class="event-date">Coming Soon · 2025</p>
+        <h3 class="event-title">New Project Announcement</h3>
+        <p class="event-desc">MEY has an exciting new project launching in early 2025. Details coming soon — follow us on Instagram to be the first to know.</p>
+        <span class="event-tag">Stay Tuned</span>
+      </div>
+    </div>
+    <div class="event-card reveal reveal-delay-1">
+      <div class="event-img">
+        <img src="https://meynewyork.com/wp-content/uploads/2024/07/image00004-262x393.jpg" alt="Seminar" />
+      </div>
+      <div class="event-body">
+        <p class="event-date">TBD · 2025</p>
+        <h3 class="event-title">BYKARTE Treatment Seminar</h3>
+        <p class="event-desc">As one of the exclusive NYC salons carrying BYKARTE, we'll be hosting an educational seminar on this revolutionary Japanese treatment.</p>
+        <span class="event-tag">Education</span>
+      </div>
+    </div>
+    <div class="event-card reveal reveal-delay-2">
+      <div class="event-img">
+        <img src="https://meynewyork.com/wp-content/uploads/2024/07/image00002-262x393.jpg" alt="Collaboration" />
+      </div>
+      <div class="event-body">
+        <p class="event-date">Ongoing</p>
+        <h3 class="event-title">Community Collaborations</h3>
+        <p class="event-desc">We're always open to collaborating with like-minded brands, artists, and creatives. Reach out if you'd like to work together.</p>
+        <span class="event-tag">Collaboration</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="past-section">
+  <div class="reveal">
+    <p class="section-label">Past Events</p>
+    <h2 class="section-title">MEY <em>History</em></h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="past-grid">
+    <div class="past-card reveal">
+      <p class="past-date">May 10, 2024</p>
+      <h3 class="past-title">Vintage Pop-Up at MEY</h3>
+      <p class="past-desc">An unforgettable afternoon pop-up at 90 E 3rd St featuring vintage clothing from @pimbechevintage, @yooca_vintage, DJ sets by Masa and Kazunogucchi, and wines & beers from @ninecasesnyc. 12–5pm.</p>
+    </div>
+    <div class="past-card reveal reveal-delay-1">
+      <p class="past-date">December 2024</p>
+      <h3 class="past-title">Year-End Celebration</h3>
+      <p class="past-desc">The MEY crew wrapped up 2024 with a celebration of growth, gratitude, and community. Fully booked every single day — thank you to every client who trusted us this year.</p>
+    </div>
+    <div class="past-card reveal reveal-delay-2">
+      <p class="past-date">Ongoing · 2024</p>
+      <h3 class="past-title">BYKARTE Launch</h3>
+      <p class="past-desc">MEY became one of only a few NYC salons selected by Hoyu to carry the exclusive BYKARTE 5-step treatment — a milestone for our team and our clients.</p>
+    </div>
+  </div>
+</div>
+
+<section style="background:var(--black);padding:6rem 4rem;text-align:center;">
+  <div class="reveal">
+    <p class="section-label" style="color:var(--gold);">Stay Connected</p>
+    <h2 class="section-title" style="color:var(--white);">Follow for <em>Updates</em></h2>
+    <div class="section-divider" style="margin:0 auto 2rem;"></div>
+    <p style="color:rgba(250,250,247,0.5);max-width:500px;margin:0 auto 2rem;line-height:2;font-size:0.9rem;">All event announcements, collaborations, and news are shared first on our Instagram. Give us a follow so you never miss out.</p>
+    <a href="https://www.instagram.com/meynewyork/" target="_blank" class="btn-primary">@meynewyork on Instagram</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand-name">MEY New York</div>
+      <p class="footer-tagline">"Warm in spirit,<br>cool in style"</p>
+    </div>
+    <div>
+      <p class="footer-col-title">Navigate</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="index.html#stylists">Our Stylists</a></li>
+        <li><a href="index.html#pricing">Pricing</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-col-title">Info</p>
+      <ul class="footer-links">
+        <li><a href="policy.html">Salon Policy</a></li>
+        <li><a href="bykarte.html">BYKARTE Treatment</a></li>
+        <li><a href="recruit.html">Join Our Team</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-col-title">Visit Us</p>
+      <ul class="footer-links">
+        <li><a href="#">90 E 3rd St, NY 10003</a></li>
+        <li><a href="mailto:mey@meynewyork.com">mey@meynewyork.com</a></li>
+        <li><a href="https://www.instagram.com/meynewyork/" target="_blank">@meynewyork</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2024 MEY New York. All rights reserved.</span>
+    <a href="https://www.instagram.com/meynewyork/" target="_blank" class="footer-ig">Instagram ↗</a>
+  </div>
+</footer>
+
+<script>
+function toggleMenu() { document.getElementById('navLinks').classList.toggle('open'); }
+const revealEls = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+}, { threshold: 0.1 });
+revealEls.forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
